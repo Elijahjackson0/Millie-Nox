@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>{% block title %}Our Dogs{% endblock %}</title>
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="{{ url_for('static', filename='style.css')}}"
+    />
+  </head>
+  <body>
+  <nav>
+<a href="{{ url_for('home') }}">home page</a> |
+<a href="{{ url_for('millie') }}">millie page</a> |
+<a href="{{ url_for('nox') }}">nox page</a> |
+<a href="{{ url_for('stats') }}">stats page</a>
+</nav>
+    {% block content %}{% endblock %}
+  </body>
+</html>

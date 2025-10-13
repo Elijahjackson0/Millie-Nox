@@ -1,0 +1,16 @@
+{% extends "base.html"%}
+<link rel='stylesheet' type="text/css" href="{{ url_for('static', filename='style.css') }}">
+<html>
+{%block title%} Millie {%endblock%}   
+{%block content%}
+    <body>
+    <h1>Our dog Millie!!</h1>
+    <p>{{ MI1}}</p>
+    <p>{{ MI2}}</p>
+    <p>{{ MI3}}</p>
+    <p>{{ MI4}}</p> 
+    <p>{{ MI5}}</p>
+    <img src="{{ url_for('static', filename='1000006664.jpg') }}" alt="Flask Image" width="300">
+    <img src="{{ url_for('static', filename='1000008275.jpg') }}" alt="Flask Image" width="300">
+    <body>
+{%endblock%}

@@ -1,0 +1,18 @@
+{% extends "base.html"%}
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {%block title%}>Millie and nox{%endblock%}
+</head>
+{%block content%}
+<body>
+    <h1>Millie and Nox</h1>
+    <p>{{ MP1}}</p>
+    <p>{{ MP2}}</p>
+    <p>{{ MP3}}</p>
+    <p>{{ MP4}}</p>
+    <img src="{{ url_for('static', filename='1000004439.jpg') }}" alt="Flask Image" width="300">
+</body>{%endblock%}
+</html>

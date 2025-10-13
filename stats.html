@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Statistics</title>
+<link rel='stylesheet' type="text/css" href="{{ url_for('static', filename='style.css') }}">
+<body>
+    <h1>🎃 Website Statistics 🎃</h1>
+    
+    <h2>Total Visitors: {{ total }}</h2>
+    
+    <h2>Visitors by Page:</h2>
+    <p>Home Page: {{ home_count }}</p>
+    <p>Millie's Page: {{ millie_count }}</p>
+    <p>Nox's Page: {{ nox_count }}</p>
+    
+    
+    
+    <a href="/">← Back to Home</a>
+</body>
+</html>
